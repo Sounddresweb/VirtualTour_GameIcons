@@ -126,5 +126,11 @@
 
       document.body.appendChild(script);
     </script>
+        <script>
+      // iOS Safari: evita el zoom de pantalla completa al pellizcar
+      ["gesturestart", "gesturechange", "gestureend"].forEach(function (e) {
+        document.addEventListener(e, function (ev) { ev.preventDefault(); });
+      });
+    </script>
   </body>
 </html>

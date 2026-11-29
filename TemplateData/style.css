@@ -54,7 +54,8 @@ body::before {
 #unity-canvas { 
   width: 100% !important;
   height: calc(100% - 44px) !important;
-  background: #0b0e14; 
+  background: #0b0e14;
+  touch-action: none; 
 }
 
 #unity-container.unity-mobile { 
