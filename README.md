@@ -44,16 +44,6 @@ En el menú principal, el botón **Controles** vuelve a mostrar estas instruccio
 * **Web:** HTML5 y CSS3 personalizados, con diseño adaptativo y aviso para móviles.
 * **Publicación:** Git y GitHub Pages.
 
----
-
-## 📋 Evaluación (Fase 4)
-
-La aplicación fue evaluada por 3 expertos (escala de 1 a 5) y 5 usuarios sin conocimientos técnicos (respuestas Sí / No).
-
-* Expertos: promedio general de **4,76 / 5**.
-* Usuarios: **94 %** de cumplimiento (66 de 70 respuestas).
-
-Con base en los resultados se implementaron mejoras en la navegación para celular, el zoom táctil, el panel de información en pantalla vertical, la ortografía y los créditos.
 
 ---
 
