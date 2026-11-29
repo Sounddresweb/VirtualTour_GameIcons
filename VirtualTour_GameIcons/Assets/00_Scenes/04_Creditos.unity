@@ -153,11 +153,11 @@ RectTransform:
   - {fileID: 163723603}
   m_Father: {fileID: 1626471445}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0}
-  m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 593.1035, y: 50.023193}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: -62.299988, y: 173.47}
   m_SizeDelta: {x: 160, y: 30}
-  m_Pivot: {x: 0.21941403, y: -0.3326305}
+  m_Pivot: {x: 1, y: 0}
 --- !u!114 &7697041
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -334,8 +334,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1754346365}
   m_HandleRect: {fileID: 1754346364}
   m_Direction: 0
-  m_Value: 1
-  m_Size: 0.99999994
+  m_Value: 0
+  m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -1013,7 +1013,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 697995484}
   m_HandleRect: {fileID: 697995483}
   m_Direction: 2
-  m_Value: 0
+  m_Value: 1
   m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:
@@ -1875,9 +1875,9 @@ MonoBehaviour:
   m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 1920, y: 1080}
+  m_ReferenceResolution: {x: 1080, y: 1920}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 0.5
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -2242,11 +2242,11 @@ RectTransform:
   - {fileID: 1471973472}
   m_Father: {fileID: 1626471445}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0}
-  m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 770.7216, y: 42.540283}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 50.48999, y: 172.43}
   m_SizeDelta: {x: 160, y: 30}
-  m_Pivot: {x: 5.3171, y: -0.58228534}
+  m_Pivot: {x: 0, y: 0}
 --- !u!114 &2037906312
 MonoBehaviour:
   m_ObjectHideFlags: 0

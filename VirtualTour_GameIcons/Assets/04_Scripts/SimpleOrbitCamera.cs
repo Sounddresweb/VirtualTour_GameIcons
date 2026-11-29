@@ -27,13 +27,15 @@ public class SimpleOrbitCamera : MonoBehaviour
     {
         if (target == null) return;
 
-        if (Input.GetMouseButton(0))
+     // Con dos dedos se hace zoom (PinchZoom): no rotar la cámara en ese momento.
+        bool pinching = Input.touchCount >= 2;
+
+        if (Input.GetMouseButton(0) && !pinching)
         {
             currentX += Input.GetAxis("Mouse X") * rotationSpeed * Time.deltaTime;
             currentY -= Input.GetAxis("Mouse Y") * rotationSpeed * Time.deltaTime;
             currentY = Mathf.Clamp(currentY, minVerticalAngle, maxVerticalAngle);
         }
-
         distance -= Input.GetAxis("Mouse ScrollWheel") * zoomSpeed;
         distance = Mathf.Clamp(distance, minDistance, maxDistance);
 
