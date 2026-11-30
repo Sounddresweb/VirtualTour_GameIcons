@@ -53,23 +53,25 @@ En el menú principal, el botón **Controles** vuelve a mostrar estas instruccio
 
 Los modelos se obtuvieron en Sketchfab y se usan bajo la licencia [Creative Commons Atribución 4.0](http://creativecommons.org/licenses/by/4.0/).
 
-* **Kratos:** lowpolypal. (2025). *Kratos God Of War* [Modelo 3D]. Sketchfab. [ENLACE]
-* **Jefe Maestro / Master Chief:** shadow421. (2021). *Master Chief Halo Infinite* [Modelo 3D]. Sketchfab. [ENLACE]
-* **Marcus Fenix:** lazaro3d. (2022). *Marcus Fenix - Gears of War 3* [Modelo 3D]. Sketchfab. [ENLACE]
+* **Kratos:** lowpolypal. (2025). *Kratos God Of War* [Modelo 3D]. Sketchfab. https://skfb.ly/pGXDy. Licencia: CC Attribution (http://creativecommons.org/licenses/by/4.0/).
+* **Jefe Maestro / Master Chief:** shadow421. (2021). *Master Chief Halo Infinite* [Modelo 3D]. Sketchfab. https://skfb.ly/6X88Q. Licencia: CC Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+* **Marcus Fenix:** lazaro3d. (2022). *Marcus Fenix - Gears of War 3* [Modelo 3D]. Sketchfab. https://skfb.ly/owTQs. Licencia: CC Attribution (http://creativecommons.org/licenses/by/4.0/).
+
 
 ### Entornos y materiales (Unity Asset Store)
 
-* [AUTOR]. ([AÑO]). *AllSky Free - 10 Sky / Skybox Set* [Recurso de Unity Asset Store]. Unity Asset Store. [ENLACE]
-* [AUTOR]. ([AÑO]). *Free Skyboxes - Space* [Recurso de Unity Asset Store]. Unity Asset Store. [ENLACE]
-* [AUTOR]. ([AÑO]). *PBR Texture Pack Vol 1* [Recurso de Unity Asset Store]. Unity Asset Store. [ENLACE]
-* [AUTOR]. ([AÑO]). *Hand Painted Stone Texture* [Recurso de Unity Asset Store]. Unity Asset Store. [ENLACE]
-* [AUTOR]. ([AÑO]). *Stylize Snow Texture* [Recurso de Unity Asset Store]. Unity Asset Store. [ENLACE]
-* [AUTOR]. ([AÑO]). *Yughues Free Metal Materials* [Recurso de Unity Asset Store]. Unity Asset Store. [ENLACE]
-* [AUTOR]. ([AÑO]). *DLNK* (cielos) [Recurso de Unity Asset Store]. Unity Asset Store. [ENLACE]
+* Richard Whitelock. (2024). *AllSky Free - 10 Sky / Skybox Set* [Recurso de Unity Asset Store]. Unity Asset Store. https://assetstore.unity.com/packages/2d/textures-materials/sky/allsky-free-10-sky-skybox-set-146014?srsltid=AY6E9618xYYd_ZD1s6AU6H5gwbWFLolx8_aGZ6i9S0k0aHubctEOY8nQ 
+* [Dogmatic Games]. (2019). *Free Skyboxes - Space* [Recurso de Unity Asset Store]. Unity Asset Store. https://assetstore.unity.com/packages/2d/textures-materials/sky/free-skyboxes-space-178953?srsltid=AY6E9608k5d73E30oqT5HaUdfhmLF1tn7RG86ip9jNP0uCDgYrv6MQ5r 
+* [Infinity Green Game Studio]. (2019). *PBR Texture Pack Vol 1* [Recurso de Unity Asset Store]. Unity Asset Store. https://assetstore.unity.com/packages/2d/textures-materials/pbr-texture-pack-vol-1-158725?srsltid=AY6E962iU1R11H2evQjEf0DIAOonMbPltvprV5wSPpDO6Ock7on86nnp 
+* [LowlyPoly]. (2020). *Hand Painted Stone Texture* [Recurso de Unity Asset Store]. Unity Asset Store. https://assetstore.unity.com/packages/2d/textures-materials/floors/hand-painted-stone-texture-73949?srsltid=AY6E961jC2Vpy31xJVI76vV2dlc3gvk_wLkTJR4ECGs0uYggzEy9rGLi 
+* [LowlyPoly]. (220). *Stylize Snow Texture* [Recurso de Unity Asset Store]. Unity Asset Store. https://assetstore.unity.com/packages/2d/textures-materials/water/stylize-snow-texture-153579?srsltid=AY6E963IsmCftmElY2Ps8Vnzw2bSE8OrDVUYj9tiPTQgxHs3vuwt8cfW 
+* [Nobiax / Yughues]. (2025). *Yughues Free Metal Materials* [Recurso de Unity Asset Store]. Unity Asset Store. https://assetstore.unity.com/packages/2d/textures-materials/metals/yughues-free-metal-materials-12949?srsltid=AY6E962NZYC1eG_0CoeJM8wB-C9aN-q4eo0LKpFawM-jfUrO_6pZsiYL 
+* [ANGRY MESH]. (2022). *DLNK* (cielos) [Recurso de Unity Asset Store]. Unity Asset Store. https://assetstore.unity.com/popular-assets/skyboxes?srsltid=AY6E961i5FaVQBk1KtvVw4G3m0PWQqSAqYiLPgvUDRBQGivRFDxsj078 
 
 ### Sonido
 
-* [AUTOR]. ([AÑO]). *[Título de la pista]* [Música]. [Sitio]. [ENLACE]. Licencia: [LICENCIA].
+* (Soundly, 2026). Musical, Song Phrase, Epic, Cinematic, Games, Hopeful, Heroic SND115713. Licencia: [(Licencia CC BY].getsoundly.com 
 
 ### Textos y apoyo de inteligencia artificial
 
